@@ -1,0 +1,158 @@
+/* App.css — SCADA UI Styling */
+
+/* Root container */
+.scada-root {
+  background: linear-gradient(135deg, #0a0f1f 20%, #13223d 80%);
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  padding: 12px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Compact top panel */
+.top-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #111a2b;
+  border: 1px solid #22314d;
+  border-radius: 10px;
+  padding: 10px 18px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+  margin-bottom: 12px;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: 0.6px;
+  color: #93c5fd;
+  margin-bottom: 8px;
+}
+
+.controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.ctrl-label {
+  font-size: 11px;
+  color: #9fb9cf;
+}
+
+/* Metal buttons */
+.metal-btn {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: linear-gradient(to bottom, #2e3a50, #1b2535);
+  color: #cfefff;
+  border: 1px solid #40516e;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.metal-btn:hover {
+  background: linear-gradient(to bottom, #3b4d69, #25344a);
+}
+.metal-btn:disabled {
+  background: #2a3344;
+  color: #555;
+  cursor: not-allowed;
+}
+
+.metal-btn-active {
+  background: linear-gradient(to bottom, #60a5fa, #2563eb);
+  border-color: #3b82f6;
+  color: #fff;
+}
+
+.metal-btn-green {
+  background: linear-gradient(to bottom, #10b981, #047857);
+  border-color: #0f766e;
+  color: #fff;
+}
+
+.metal-btn-danger {
+  background: linear-gradient(to bottom, #dc2626, #7f1d1d);
+  border-color: #b91c1c;
+  color: #fff;
+}
+
+/* Network lights */
+.net-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.net-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.net-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.net-label {
+  font-size: 12px;
+  color: #9fb9cf;
+}
+
+/* Diagram card */
+.diagram-card {
+  flex: 1;
+  background: #0b1220;
+  border-radius: 10px;
+  border: 1px solid #22314d;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.diagram-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.diagram-area {
+  background: #050b18;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+/* Blink animation for alarms */
+@keyframes blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+.blink {
+  animation: blink 1s infinite;
+}
+
+/* Right side panel */
+.side-panel {
+  width: 240px;
+  background: #0e172a;
+  border: 1px solid #22314d;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

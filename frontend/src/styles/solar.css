@@ -1,0 +1,198 @@
+.solar-container {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e3a8a 25%, #3b82f6 75%, #60a5fa 100%);
+  color: #e0e0e0;
+  min-height: 100vh;
+  padding: 30px 40px;
+  text-align: center;
+}
+
+/* Title and subtitle */
+.solar-title {
+  font-size: 2.4rem;
+  color: #facc15;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.solar-subtitle {
+  font-size: 1.1rem;
+  color: #e0f2fe;
+  margin-bottom: 30px;
+}
+
+/* Grid layout for district cards */
+.solar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+/* Card styling */
+.solar-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+
+.solar-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 15px rgba(250, 204, 21, 0.6);
+}
+
+/* Image inside card */
+.solar-image img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-bottom: 2px solid #facc15;
+}
+
+.solar-card h3 {
+  padding: 10px;
+  font-size: 1.1rem;
+  color: #fff7ed;
+}
+
+/* ========================== */
+/* IMPROVED POPUP / MODAL CSS */
+/* ========================== */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  backdrop-filter: blur(4px);
+}
+
+/* Main popup box */
+.modal-content {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  color: #f8fafc;
+  padding: 30px;
+  border-radius: 16px;
+  width: 420px;
+  position: relative;
+  text-align: left;
+  animation: popIn 0.4s ease;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.5);
+}
+
+/* Animation for smooth entrance */
+@keyframes popIn {
+  from { transform: scale(0.85) translateY(10px); opacity: 0; }
+  to { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #f87171;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  transform: scale(1.3);
+  color: #ef4444;
+}
+
+/* Modal title */
+.modal-content h2 {
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #facc15;
+  border-bottom: 2px solid rgba(250, 204, 21, 0.4);
+  padding-bottom: 6px;
+}
+
+/* Image in modal */
+.modal-image {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.modal-image img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid rgba(250, 204, 21, 0.3);
+}
+
+/* Data layout */
+.solar-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.solar-modal-body p {
+  margin: 0;
+  padding: 10px 12px;
+  background: rgba(59, 130, 246, 0.1);
+  border-left: 4px solid #3b82f6;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #e0f2fe;
+  transition: background 0.3s;
+}
+
+.solar-modal-body p:hover {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+/* Label emphasis */
+.solar-modal-body strong {
+  color: #facc15;
+}
+
+/* Optional glowing ring on active district */
+.active-district {
+  border: 2px solid #facc15;
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.5);
+}
+/* Search Input */
+.solar-search {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 15px;
+  margin: 20px auto;
+  display: block;
+  border: 2px solid #60a5fa; /* blue border */
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.solar-search:focus {
+  border-color: #facc15; /* yellow border on focus */
+  box-shadow: 0 0 10px rgba(250, 204, 21, 0.5);
+}
+
+.solar-search::placeholder {
+  color: #94a3b8; /* gray placeholder */
+  font-style: italic;
+}

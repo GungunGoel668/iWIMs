@@ -1,0 +1,97 @@
+.ro-all-container {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, #0a1a40 25%, #1e3a8a 50%, #3b82f6 75%, #60a5fa 100%);
+  color: #f1f1f1;
+  min-height: 100vh;
+}
+
+.ro-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.ro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.ro-city-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s, background 0.3s;
+}
+.ro-city-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.ro-city-name {
+  font-size: 1.3rem;
+  color: #e0e0ff;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.ro-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ro-metric {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.ro-icon {
+  margin-right: 10px;
+  color: #90cdf4;
+  font-size: 1.1rem;
+}
+
+/* Status colors */
+.status.running b {
+  color: #22c55e;
+}
+.status.standby b {
+  color: #eab308;
+}
+.status.maintenance b {
+  color: #ef4444;
+}
+.ro-search-box {
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.ro-search-icon {
+  font-size: 18px;
+  margin-right: 10px;
+  color: #1e90ff;
+}
+
+.ro-search-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}

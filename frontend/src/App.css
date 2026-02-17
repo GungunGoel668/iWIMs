@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.dashboard {
+  text-align: center;
+  background-image: url("/back.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  min-height: 100vh;
+  padding-top: 90px;
+}
+.toggle-password{
+  position: fixed;
+  top: 43vh;
+  left: 48vw;
+}
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #0a1a40 25%, #1e3a8a 50%, #3b82f6 75%, #60a5fa 100%);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 97vw;
+}
+
+.top-buttons button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.top-buttons button:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 15px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.profile-icon {
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  padding: 4px;
+  position: relative;
+  left: 32vw;
+}
+
+.profile-email {
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
+
+.logout-icon {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+/* RIGHT LOGOUT ICON */
+.logout-icon {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  transition: 0.2s ease;
+}
+
+.logout-icon:hover {
+  background: rgba(255, 50, 50, 0.4);
+  transform: scale(1.1);
+}
+
+/* TITLE */
+.dashboard-title {
+  font-size: 2.8rem;
+  margin-bottom: 50px;
+  padding: 10px 0;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1f3a93, #21559e, #6679bd);
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+/* MODULE GRID */
+.modules {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 70px;
+}
+
+.module-link {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.module-link:hover {
+  transform: scale(1.1);
+}
+
+.module-image {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 45px;
+  transition: all 0.3s;
+}
+
+.module-image:hover {
+  transform: scale(1.15);
+}
+
+.module-name {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+/* Dashboard title scales with root font size */
+.dashboard-title {
+  font-size: 1.5em; /* scales with parent font size */
+}
+
+/* Module names scale */
+.module-name {
+  font-size: 1em;
+}
+
+/* Top bar buttons scale */
+.top-buttons button {
+  font-size: 1em;
+}
+
+/* Profile email scales */
+.profile-email {
+  font-size: 0.9em;
+}

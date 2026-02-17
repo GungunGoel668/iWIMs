@@ -1,0 +1,168 @@
+/* 🌊 Rajasthan Water Level Map - Gradient Theme */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0a1a40 20%, #1e3a8a 50%, #3b82f6 80%, #60a5fa 100%);
+  color: #e0e0e0;
+}
+
+/* Main Heading */
+h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-top: 15px;
+  color: #f5f5f5;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Control Panel */
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin: 15px auto;
+  width: 90%;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Dropdowns — SCADA Blue Theme */
+#controls select {
+  background: linear-gradient(135deg, #1e3a8a 10%, #3b82f6 90%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+#controls select:hover {
+  background: linear-gradient(135deg, #3b82f6 10%, #60a5fa 90%);
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#controls select:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 6px rgba(96, 165, 250, 0.8);
+}
+
+/* Dropdown option colors */
+#controls select option {
+  background-color: #0a1a40;
+  color: #f0f0f0;
+}
+
+/* Buttons */
+#controls button,
+#darkToggle {
+  background: linear-gradient(135deg, #1e3a8a 20%, #3b82f6 80%, #60a5fa 100%);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+#controls button:hover,
+#darkToggle:hover {
+  background: linear-gradient(135deg, #0a1a40 20%, #1e3a8a 50%, #3b82f6 80%);
+  transform: scale(1.05);
+}
+
+/* Month Label */
+#monthLabel {
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Top Right Panel */
+#topRight {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+}
+
+#topRight label {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #f1f1f1;
+}
+
+/* Map Container */
+#map {
+  width: 96%;
+  height: 82vh;
+  margin: 15px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Legend */
+.legend {
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 10px;
+  font-size: 12px;
+  border-radius: 8px;
+  line-height: 18px;
+}
+
+.legend i {
+  width: 18px;
+  height: 12px;
+  float: left;
+  margin-right: 6px;
+  opacity: 0.9;
+  border-radius: 3px;
+}
+
+/* Dark Mode Body */
+body.dark {
+  background: linear-gradient(135deg, #020617 10%, #1e293b 50%, #334155 90%);
+  color: #f1f5f9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #controls {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #map {
+    height: 70vh;
+  }
+
+  #topRight {
+    right: 10px;
+    top: 5px;
+    padding: 8px 12px;
+  }
+}

@@ -1,0 +1,153 @@
+/* ====================== ROOT ====================== */
+.analytics-root {
+  padding: 20px;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+/* ====================== HEADER ====================== */
+.analytics-header h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* ---------------- Select / Button styling ---------------- */
+.analytics-header select {
+  padding: 10px 14px;
+  background: #0a1a40;
+  color: #ffffff;
+  border: 1px solid #3b82f6;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.analytics-header select:hover {
+  background: #10224f;
+  border-color: #60a5fa;
+}
+
+/* Button */
+.btn-dark {
+  padding: 10px 16px;
+  background: #0a1a40;
+  color: white;
+  border: 1px solid #3b82f6;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.btn-dark:hover {
+  background: #10224f;
+  border-color: #60a5fa;
+}
+
+/* ====================== CARDS ====================== */
+.card {
+  background: linear-gradient(
+    135deg,
+    #0a1a40 25%,
+    #1e3a8a 50%,
+    #3b82f6 75%,
+    #60a5fa 100%
+  );
+  padding: 18px;
+  border-radius: 18px;
+  color: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 26px rgba(0,0,0,0.35);
+}
+
+/* ====================== SUMMARY METRICS ====================== */
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.summary-metric .metric-value {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.summary-metric .metric-title {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+/* ====================== CHART CARDS ====================== */
+.chart-card {
+  padding: 20px;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+}
+
+/* TITLE */
+.chart-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ====================== LIGHT GRAPH THEME ====================== */
+
+/* --- Grid lines: White + soft --- */
+.chart-card .recharts-cartesian-grid line {
+  stroke: rgba(255, 255, 255, 0.35) !important;
+}
+
+/* --- Axis lines --- */
+.chart-card .recharts-cartesian-axis line,
+.chart-card .recharts-cartesian-axis tick line {
+  stroke: rgba(255, 255, 255, 0.55) !important;
+}
+
+/* --- Axis labels + ticks text (white/light) --- */
+.chart-card text {
+  fill: #ffffff !important;
+  font-size: 13px;
+}
+
+/* --- Tooltip text dark so visible on white box --- */
+.chart-card .recharts-tooltip-wrapper {
+  color: #000 !important;
+}
+
+/* ====================== LINE CHART ====================== */
+.chart-card .recharts-line path {
+  stroke: #ffffff !important;    /* WHITE line */
+  stroke-width: 3px !important;
+}
+
+.chart-card .recharts-area-area {
+  fill: rgba(255, 255, 255, 0.18) !important;
+}
+
+/* ====================== BAR CHART ====================== */
+/* Light blue bars */
+.chart-card .recharts-bar-rectangle {
+  fill: #90c7ff !important;
+}
+
+/* Selected district bar - slightly darker blue */
+.chart-card .recharts-bar-rectangle:hover {
+  opacity: 0.9;
+}
+
+.chart-card .recharts-legend-item text {
+  fill: #ffffff !important;
+}
