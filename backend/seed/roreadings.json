@@ -1,0 +1,322 @@
+[
+  {
+    "district": "Ajmer",
+    "flow": 152,
+    "pressure": 3.52,
+    "tds": 61,
+    "temp": 29.5,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.567Z",
+    "__v": 0
+  },
+  {
+    "district": "Alwar",
+    "flow": 211,
+    "pressure": 3.28,
+    "tds": 71,
+    "temp": 36.9,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.616Z",
+    "__v": 0
+  },
+  {
+    "district": "Banswara",
+    "flow": 186,
+    "pressure": 3.05,
+    "tds": 30,
+    "temp": 28.7,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.631Z",
+    "__v": 0
+  },
+  {
+    "district": "Baran",
+    "flow": 226,
+    "pressure": 3.41,
+    "tds": 73,
+    "temp": 31.2,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.642Z",
+    "__v": 0
+  },
+  {
+    "district": "Barmer",
+    "flow": 183,
+    "pressure": 3.97,
+    "tds": 37,
+    "temp": 38.2,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.648Z",
+    "__v": 0
+  },
+  {
+    "district": "Bharatpur",
+    "flow": 225,
+    "pressure": 2.08,
+    "tds": 37,
+    "temp": 27.6,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.652Z",
+    "__v": 0
+  },
+  {
+    "district": "Bhilwara",
+    "flow": 170,
+    "pressure": 2.84,
+    "tds": 54,
+    "temp": 38.5,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.658Z",
+    "__v": 0
+  },
+  {
+    "district": "Bikaner",
+    "flow": 153,
+    "pressure": 3.89,
+    "tds": 50,
+    "temp": 36.3,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.664Z",
+    "__v": 0
+  },
+  {
+    "district": "Bundi",
+    "flow": 238,
+    "pressure": 2.62,
+    "tds": 44,
+    "temp": 38.9,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.670Z",
+    "__v": 0
+  },
+  {
+    "district": "Chittorgarh",
+    "flow": 229,
+    "pressure": 3.68,
+    "tds": 31,
+    "temp": 25.5,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.677Z",
+    "__v": 0
+  },
+  {
+    "district": "Churu",
+    "flow": 166,
+    "pressure": 2,
+    "tds": 46,
+    "temp": 28.8,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.683Z",
+    "__v": 0
+  },
+  {
+    "district": "Dausa",
+    "flow": 220,
+    "pressure": 3.04,
+    "tds": 56,
+    "temp": 36.7,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.689Z",
+    "__v": 0
+  },
+  {
+    "district": "Dholpur",
+    "flow": 166,
+    "pressure": 3.21,
+    "tds": 56,
+    "temp": 29.8,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.695Z",
+    "__v": 0
+  },
+  {
+    "district": "Dungarpur",
+    "flow": 225,
+    "pressure": 4,
+    "tds": 67,
+    "temp": 38.7,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.701Z",
+    "__v": 0
+  },
+  {
+    "district": "Hanumangarh",
+    "flow": 234,
+    "pressure": 3.85,
+    "tds": 51,
+    "temp": 27.5,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.706Z",
+    "__v": 0
+  },
+  {
+    "district": "Jaipur",
+    "flow": 225,
+    "pressure": 3.3,
+    "tds": 79,
+    "temp": 33.4,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.713Z",
+    "__v": 0
+  },
+  {
+    "district": "Jaisalmer",
+    "flow": 157,
+    "pressure": 3.53,
+    "tds": 70,
+    "temp": 28.5,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.719Z",
+    "__v": 0
+  },
+  {
+    "district": "Jalore",
+    "flow": 166,
+    "pressure": 3.97,
+    "tds": 75,
+    "temp": 25.9,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.724Z",
+    "__v": 0
+  },
+  {
+    "district": "Jhalawar",
+    "flow": 152,
+    "pressure": 2.89,
+    "tds": 50,
+    "temp": 31.8,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.730Z",
+    "__v": 0
+  },
+  {
+    "district": "Jhunjhunu",
+    "flow": 178,
+    "pressure": 3.34,
+    "tds": 49,
+    "temp": 31.6,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.737Z",
+    "__v": 0
+  },
+  {
+    "district": "Jodhpur",
+    "flow": 216,
+    "pressure": 2.26,
+    "tds": 54,
+    "temp": 38.6,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.742Z",
+    "__v": 0
+  },
+  {
+    "district": "Karauli",
+    "flow": 187,
+    "pressure": 2.24,
+    "tds": 76,
+    "temp": 36.2,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.749Z",
+    "__v": 0
+  },
+  {
+    "district": "Kota",
+    "flow": 156,
+    "pressure": 3.36,
+    "tds": 50,
+    "temp": 28.4,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.755Z",
+    "__v": 0
+  },
+  {
+    "district": "Nagaur",
+    "flow": 173,
+    "pressure": 2.33,
+    "tds": 66,
+    "temp": 31.8,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.760Z",
+    "__v": 0
+  },
+  {
+    "district": "Pali",
+    "flow": 186,
+    "pressure": 3.44,
+    "tds": 60,
+    "temp": 26.4,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.767Z",
+    "__v": 0
+  },
+  {
+    "district": "Pratapgarh",
+    "flow": 152,
+    "pressure": 3.26,
+    "tds": 47,
+    "temp": 28.6,
+    "status": "Running",
+    "updatedAt": "2025-11-28T10:31:36.774Z",
+    "__v": 0
+  },
+  {
+    "district": "Rajsamand",
+    "flow": 244,
+    "pressure": 2.85,
+    "tds": 59,
+    "temp": 39.3,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T10:31:36.780Z",
+    "__v": 0
+  },
+  {
+    "district": "Sri Ganganagar",
+    "flow": 135,
+    "pressure": 3.9,
+    "tds": 70,
+    "temp": 28.9,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T09:40:32.872Z",
+    "__v": 0
+  },
+  {
+    "district": "Tonk",
+    "flow": 150,
+    "pressure": 2.13,
+    "tds": 68,
+    "temp": 32,
+    "status": "Standby",
+    "updatedAt": "2025-11-28T09:40:32.873Z",
+    "__v": 0
+  },
+  {
+    "district": "Udaipur",
+    "flow": 206,
+    "pressure": 3.21,
+    "tds": 63,
+    "temp": 37.6,
+    "status": "Running",
+    "updatedAt": "2025-11-28T09:40:32.874Z",
+    "__v": 0
+  },
+  {
+    "district": "Sikar",
+    "__v": 0,
+    "flow": 173,
+    "pressure": 3.65,
+    "status": "Running",
+    "tds": 46,
+    "temp": 35.9,
+    "updatedAt": "2025-12-21T13:28:48.794Z"
+  },
+  {
+    "district": "Sirohi",
+    "__v": 0,
+    "flow": 248,
+    "pressure": 2.55,
+    "status": "Running",
+    "tds": 68,
+    "temp": 26.8,
+    "updatedAt": "2025-12-21T13:28:48.797Z"
+  }
+]

@@ -1,0 +1,1831 @@
+[
+  {
+    "id": "ajmer",
+    "district": "Ajmer",
+    "name": "Ajmer",
+    "stations": [
+      "Pushkar",
+      "Nasirabad",
+      "Kishangarh"
+    ],
+    "summary": {
+      "totalAssets": 169,
+      "activeAssets": 106,
+      "flow": 522,
+      "pressure": 1.42,
+      "alerts": 14
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 3,
+      "assets": 104,
+      "alerts": 4,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 32,
+        "_id": "6948cbd34615c27562f987eb"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 32,
+        "_id": "6948cbd34615c27562f987ec"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 87,
+        "_id": "6948cbd34615c27562f987ed"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 89,
+        "_id": "6948cbd34615c27562f987ee"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 71,
+        "_id": "6948cbd34615c27562f987ef"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 53,
+        "_id": "6948cbd34615c27562f987f0"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 46,
+        "_id": "6948cbd34615c27562f987f1"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.756Z",
+    "updatedAt": "2025-12-22T04:40:51.506Z"
+  },
+  {
+    "id": "alwar",
+    "district": "Alwar",
+    "name": "Alwar",
+    "stations": [
+      "Bala Quila",
+      "Neemrana",
+      "Sariska"
+    ],
+    "summary": {
+      "totalAssets": 417,
+      "activeAssets": 290,
+      "flow": 488,
+      "pressure": 2.82,
+      "alerts": 13
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 3,
+      "assets": 117,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 37,
+        "_id": "6948cbd34615c27562f987f4"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 49,
+        "_id": "6948cbd34615c27562f987f5"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 81,
+        "_id": "6948cbd34615c27562f987f6"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 50,
+        "_id": "6948cbd34615c27562f987f7"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 43,
+        "_id": "6948cbd34615c27562f987f8"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 91,
+        "_id": "6948cbd34615c27562f987f9"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 27,
+        "_id": "6948cbd34615c27562f987fa"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.758Z",
+    "updatedAt": "2025-12-22T04:40:51.509Z"
+  },
+  {
+    "id": "banswara",
+    "district": "Banswara",
+    "name": "Banswara",
+    "stations": [],
+    "summary": {
+      "totalAssets": 474,
+      "activeAssets": 295,
+      "flow": 327,
+      "pressure": 3.89,
+      "alerts": 15
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 135,
+      "alerts": 4,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 65,
+        "_id": "6948cbd34615c27562f987fd"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 40,
+        "_id": "6948cbd34615c27562f987fe"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 92,
+        "_id": "6948cbd34615c27562f987ff"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f98800"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 24,
+        "_id": "6948cbd34615c27562f98801"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 75,
+        "_id": "6948cbd34615c27562f98802"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 83,
+        "_id": "6948cbd34615c27562f98803"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.758Z",
+    "updatedAt": "2025-12-22T04:40:51.512Z"
+  },
+  {
+    "id": "baran",
+    "district": "Baran",
+    "name": "Baran",
+    "stations": [],
+    "summary": {
+      "totalAssets": 298,
+      "activeAssets": 116,
+      "flow": 369,
+      "pressure": 4.32,
+      "alerts": 4
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 174,
+      "alerts": 1,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 76,
+        "_id": "6948cbd34615c27562f98806"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 35,
+        "_id": "6948cbd34615c27562f98807"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 64,
+        "_id": "6948cbd34615c27562f98808"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 94,
+        "_id": "6948cbd34615c27562f98809"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 97,
+        "_id": "6948cbd34615c27562f9880a"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 63,
+        "_id": "6948cbd34615c27562f9880b"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 35,
+        "_id": "6948cbd34615c27562f9880c"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.758Z",
+    "updatedAt": "2025-12-22T04:40:51.516Z"
+  },
+  {
+    "id": "barmer",
+    "district": "Barmer",
+    "name": "Barmer",
+    "stations": [],
+    "summary": {
+      "totalAssets": 460,
+      "activeAssets": 57,
+      "flow": 448,
+      "pressure": 3.95,
+      "alerts": 12
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 139,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 35,
+        "_id": "6948cbd34615c27562f9880f"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 62,
+        "_id": "6948cbd34615c27562f98810"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 90,
+        "_id": "6948cbd34615c27562f98811"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 45,
+        "_id": "6948cbd34615c27562f98812"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 35,
+        "_id": "6948cbd34615c27562f98813"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 79,
+        "_id": "6948cbd34615c27562f98814"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 91,
+        "_id": "6948cbd34615c27562f98815"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.758Z",
+    "updatedAt": "2025-12-22T04:40:51.520Z"
+  },
+  {
+    "id": "bhilwara",
+    "district": "Bhilwara",
+    "name": "Bhilwara",
+    "stations": [],
+    "summary": {
+      "totalAssets": 100,
+      "activeAssets": 231,
+      "flow": 451,
+      "pressure": 2.26,
+      "alerts": 15
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 116,
+      "alerts": 3,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 31,
+        "_id": "6948cbd34615c27562f98818"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 45,
+        "_id": "6948cbd34615c27562f98819"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 79,
+        "_id": "6948cbd34615c27562f9881a"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 38,
+        "_id": "6948cbd34615c27562f9881b"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 92,
+        "_id": "6948cbd34615c27562f9881c"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 36,
+        "_id": "6948cbd34615c27562f9881d"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 86,
+        "_id": "6948cbd34615c27562f9881e"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.758Z",
+    "updatedAt": "2025-12-22T04:40:51.524Z"
+  },
+  {
+    "id": "bikaner",
+    "district": "Bikaner",
+    "name": "Bikaner",
+    "stations": [],
+    "summary": {
+      "totalAssets": 244,
+      "activeAssets": 267,
+      "flow": 448,
+      "pressure": 4.77,
+      "alerts": 6
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 118,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 44,
+        "_id": "6948cbd34615c27562f98821"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 77,
+        "_id": "6948cbd34615c27562f98822"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 34,
+        "_id": "6948cbd34615c27562f98823"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 64,
+        "_id": "6948cbd34615c27562f98824"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 81,
+        "_id": "6948cbd34615c27562f98825"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 53,
+        "_id": "6948cbd34615c27562f98826"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 27,
+        "_id": "6948cbd34615c27562f98827"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.528Z"
+  },
+  {
+    "id": "bundi",
+    "district": "Bundi",
+    "name": "Bundi",
+    "stations": [],
+    "summary": {
+      "totalAssets": 447,
+      "activeAssets": 156,
+      "flow": 496,
+      "pressure": 3.13,
+      "alerts": 7
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 113,
+      "alerts": 1,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 57,
+        "_id": "6948cbd34615c27562f9882a"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 67,
+        "_id": "6948cbd34615c27562f9882b"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 46,
+        "_id": "6948cbd34615c27562f9882c"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 68,
+        "_id": "6948cbd34615c27562f9882d"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 45,
+        "_id": "6948cbd34615c27562f9882e"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 25,
+        "_id": "6948cbd34615c27562f9882f"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 53,
+        "_id": "6948cbd34615c27562f98830"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.533Z"
+  },
+  {
+    "id": "chittorgarh",
+    "district": "Chittorgarh",
+    "name": "Chittorgarh",
+    "stations": [],
+    "summary": {
+      "totalAssets": 499,
+      "activeAssets": 187,
+      "flow": 344,
+      "pressure": 2.44,
+      "alerts": 11
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 164,
+      "alerts": 3,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 47,
+        "_id": "6948cbd34615c27562f98833"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 32,
+        "_id": "6948cbd34615c27562f98834"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f98835"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 93,
+        "_id": "6948cbd34615c27562f98836"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 42,
+        "_id": "6948cbd34615c27562f98837"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 62,
+        "_id": "6948cbd34615c27562f98838"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 61,
+        "_id": "6948cbd34615c27562f98839"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.539Z"
+  },
+  {
+    "id": "churu",
+    "district": "Churu",
+    "name": "Churu",
+    "stations": [],
+    "summary": {
+      "totalAssets": 187,
+      "activeAssets": 258,
+      "flow": 421,
+      "pressure": 1.57,
+      "alerts": 19
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 151,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 71,
+        "_id": "6948cbd34615c27562f9883c"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 49,
+        "_id": "6948cbd34615c27562f9883d"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 47,
+        "_id": "6948cbd34615c27562f9883e"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 39,
+        "_id": "6948cbd34615c27562f9883f"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 40,
+        "_id": "6948cbd34615c27562f98840"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 30,
+        "_id": "6948cbd34615c27562f98841"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f98842"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.543Z"
+  },
+  {
+    "id": "dausa",
+    "district": "Dausa",
+    "name": "Dausa",
+    "stations": [],
+    "summary": {
+      "totalAssets": 305,
+      "activeAssets": 66,
+      "flow": 302,
+      "pressure": 3.35,
+      "alerts": 14
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 165,
+      "alerts": 2,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 76,
+        "_id": "6948cbd34615c27562f98845"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 80,
+        "_id": "6948cbd34615c27562f98846"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 35,
+        "_id": "6948cbd34615c27562f98847"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 35,
+        "_id": "6948cbd34615c27562f98848"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 75,
+        "_id": "6948cbd34615c27562f98849"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 55,
+        "_id": "6948cbd34615c27562f9884a"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 28,
+        "_id": "6948cbd34615c27562f9884b"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.548Z"
+  },
+  {
+    "id": "dholpur",
+    "district": "Dholpur",
+    "name": "Dholpur",
+    "stations": [],
+    "summary": {
+      "totalAssets": 101,
+      "activeAssets": 175,
+      "flow": 525,
+      "pressure": 3.73,
+      "alerts": 15
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 175,
+      "alerts": 2,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 49,
+        "_id": "6948cbd34615c27562f9884e"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 71,
+        "_id": "6948cbd34615c27562f9884f"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 27,
+        "_id": "6948cbd34615c27562f98850"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 69,
+        "_id": "6948cbd34615c27562f98851"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 30,
+        "_id": "6948cbd34615c27562f98852"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 64,
+        "_id": "6948cbd34615c27562f98853"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 91,
+        "_id": "6948cbd34615c27562f98854"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.552Z"
+  },
+  {
+    "id": "dungarpur",
+    "district": "Dungarpur",
+    "name": "Dungarpur",
+    "stations": [],
+    "summary": {
+      "totalAssets": 197,
+      "activeAssets": 51,
+      "flow": 308,
+      "pressure": 3.26,
+      "alerts": 16
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 175,
+      "alerts": 2,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 70,
+        "_id": "6948cbd34615c27562f98857"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 61,
+        "_id": "6948cbd34615c27562f98858"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 67,
+        "_id": "6948cbd34615c27562f98859"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 30,
+        "_id": "6948cbd34615c27562f9885a"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 31,
+        "_id": "6948cbd34615c27562f9885b"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 50,
+        "_id": "6948cbd34615c27562f9885c"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 70,
+        "_id": "6948cbd34615c27562f9885d"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.556Z"
+  },
+  {
+    "id": "jaipur",
+    "district": "Jaipur",
+    "name": "Jaipur",
+    "stations": [
+      "Amer",
+      "Pink City",
+      "Vidhyadhar Nagar"
+    ],
+    "summary": {
+      "totalAssets": 203,
+      "activeAssets": 170,
+      "flow": 379,
+      "pressure": 2.24,
+      "alerts": 12
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 3,
+      "assets": 115,
+      "alerts": 4,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 29,
+        "_id": "6948cbd34615c27562f98860"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 72,
+        "_id": "6948cbd34615c27562f98861"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 66,
+        "_id": "6948cbd34615c27562f98862"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 72,
+        "_id": "6948cbd34615c27562f98863"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 47,
+        "_id": "6948cbd34615c27562f98864"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 54,
+        "_id": "6948cbd34615c27562f98865"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 89,
+        "_id": "6948cbd34615c27562f98866"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.560Z"
+  },
+  {
+    "id": "jaisalmer",
+    "district": "Jaisalmer",
+    "name": "Jaisalmer",
+    "stations": [],
+    "summary": {
+      "totalAssets": 209,
+      "activeAssets": 137,
+      "flow": 344,
+      "pressure": 3.34,
+      "alerts": 19
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 105,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 44,
+        "_id": "6948cbd34615c27562f98869"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 97,
+        "_id": "6948cbd34615c27562f9886a"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 78,
+        "_id": "6948cbd34615c27562f9886b"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 97,
+        "_id": "6948cbd34615c27562f9886c"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 73,
+        "_id": "6948cbd34615c27562f9886d"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 22,
+        "_id": "6948cbd34615c27562f9886e"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 89,
+        "_id": "6948cbd34615c27562f9886f"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.759Z",
+    "updatedAt": "2025-12-22T04:40:51.565Z"
+  },
+  {
+    "id": "jalore",
+    "district": "Jalore",
+    "name": "Jalore",
+    "stations": [],
+    "summary": {
+      "totalAssets": 234,
+      "activeAssets": 283,
+      "flow": 519,
+      "pressure": 4.55,
+      "alerts": 11
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 127,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 43,
+        "_id": "6948cbd34615c27562f98872"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 27,
+        "_id": "6948cbd34615c27562f98873"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f98874"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 99,
+        "_id": "6948cbd34615c27562f98875"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 42,
+        "_id": "6948cbd34615c27562f98876"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 77,
+        "_id": "6948cbd34615c27562f98877"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 39,
+        "_id": "6948cbd34615c27562f98878"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.569Z"
+  },
+  {
+    "id": "jhalawar",
+    "district": "Jhalawar",
+    "name": "Jhalawar",
+    "stations": [],
+    "summary": {
+      "totalAssets": 296,
+      "activeAssets": 145,
+      "flow": 524,
+      "pressure": 3.6,
+      "alerts": 14
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 132,
+      "alerts": 1,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 99,
+        "_id": "6948cbd34615c27562f9887b"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 72,
+        "_id": "6948cbd34615c27562f9887c"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 92,
+        "_id": "6948cbd34615c27562f9887d"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 66,
+        "_id": "6948cbd34615c27562f9887e"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 36,
+        "_id": "6948cbd34615c27562f9887f"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 67,
+        "_id": "6948cbd34615c27562f98880"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 35,
+        "_id": "6948cbd34615c27562f98881"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.573Z"
+  },
+  {
+    "id": "jhunjhunu",
+    "district": "Jhunjhunu",
+    "name": "Jhunjhunu",
+    "stations": [],
+    "summary": {
+      "totalAssets": 113,
+      "activeAssets": 148,
+      "flow": 462,
+      "pressure": 4.09,
+      "alerts": 14
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 146,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 78,
+        "_id": "6948cbd34615c27562f98884"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 93,
+        "_id": "6948cbd34615c27562f98885"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 49,
+        "_id": "6948cbd34615c27562f98886"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 91,
+        "_id": "6948cbd34615c27562f98887"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 56,
+        "_id": "6948cbd34615c27562f98888"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 87,
+        "_id": "6948cbd34615c27562f98889"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 27,
+        "_id": "6948cbd34615c27562f9888a"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.578Z"
+  },
+  {
+    "id": "jodhpur",
+    "district": "Jodhpur",
+    "name": "Jodhpur",
+    "stations": [],
+    "summary": {
+      "totalAssets": 104,
+      "activeAssets": 91,
+      "flow": 383,
+      "pressure": 4.43,
+      "alerts": 5
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 176,
+      "alerts": 4,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 98,
+        "_id": "6948cbd34615c27562f9888d"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 59,
+        "_id": "6948cbd34615c27562f9888e"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 47,
+        "_id": "6948cbd34615c27562f9888f"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 22,
+        "_id": "6948cbd34615c27562f98890"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 23,
+        "_id": "6948cbd34615c27562f98891"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 83,
+        "_id": "6948cbd34615c27562f98892"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 88,
+        "_id": "6948cbd34615c27562f98893"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.583Z"
+  },
+  {
+    "id": "karauli",
+    "district": "Karauli",
+    "name": "Karauli",
+    "stations": [],
+    "summary": {
+      "totalAssets": 485,
+      "activeAssets": 239,
+      "flow": 544,
+      "pressure": 4.28,
+      "alerts": 6
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 132,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 27,
+        "_id": "6948cbd34615c27562f98896"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f98897"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 73,
+        "_id": "6948cbd34615c27562f98898"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 91,
+        "_id": "6948cbd34615c27562f98899"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 21,
+        "_id": "6948cbd34615c27562f9889a"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 50,
+        "_id": "6948cbd34615c27562f9889b"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 36,
+        "_id": "6948cbd34615c27562f9889c"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.588Z"
+  },
+  {
+    "id": "kota",
+    "district": "Kota",
+    "name": "Kota",
+    "stations": [],
+    "summary": {
+      "totalAssets": 377,
+      "activeAssets": 212,
+      "flow": 454,
+      "pressure": 1.06,
+      "alerts": 2
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 106,
+      "alerts": 3,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 56,
+        "_id": "6948cbd34615c27562f9889f"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 33,
+        "_id": "6948cbd34615c27562f988a0"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 50,
+        "_id": "6948cbd34615c27562f988a1"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 80,
+        "_id": "6948cbd34615c27562f988a2"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 38,
+        "_id": "6948cbd34615c27562f988a3"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 91,
+        "_id": "6948cbd34615c27562f988a4"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 60,
+        "_id": "6948cbd34615c27562f988a5"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.592Z"
+  },
+  {
+    "id": "nagaur",
+    "district": "Nagaur",
+    "name": "Nagaur",
+    "stations": [],
+    "summary": {
+      "totalAssets": 360,
+      "activeAssets": 99,
+      "flow": 357,
+      "pressure": 3.26,
+      "alerts": 1
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 181,
+      "alerts": 1,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 82,
+        "_id": "6948cbd34615c27562f988a8"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f988a9"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 44,
+        "_id": "6948cbd34615c27562f988aa"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 53,
+        "_id": "6948cbd34615c27562f988ab"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 64,
+        "_id": "6948cbd34615c27562f988ac"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 94,
+        "_id": "6948cbd34615c27562f988ad"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 56,
+        "_id": "6948cbd34615c27562f988ae"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.596Z"
+  },
+  {
+    "id": "pali",
+    "district": "Pali",
+    "name": "Pali",
+    "stations": [],
+    "summary": {
+      "totalAssets": 249,
+      "activeAssets": 134,
+      "flow": 568,
+      "pressure": 2.16,
+      "alerts": 16
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 160,
+      "alerts": 0,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f988b1"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 32,
+        "_id": "6948cbd34615c27562f988b2"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f988b3"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 79,
+        "_id": "6948cbd34615c27562f988b4"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 99,
+        "_id": "6948cbd34615c27562f988b5"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 42,
+        "_id": "6948cbd34615c27562f988b6"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 20,
+        "_id": "6948cbd34615c27562f988b7"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.600Z"
+  },
+  {
+    "id": "rajsamand",
+    "district": "Rajsamand",
+    "name": "Rajsamand",
+    "stations": [],
+    "summary": {
+      "totalAssets": 350,
+      "activeAssets": 180,
+      "flow": 583,
+      "pressure": 1.89,
+      "alerts": 7
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 101,
+      "alerts": 2,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 50,
+        "_id": "6948cbd34615c27562f988ba"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 79,
+        "_id": "6948cbd34615c27562f988bb"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 52,
+        "_id": "6948cbd34615c27562f988bc"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 87,
+        "_id": "6948cbd34615c27562f988bd"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 70,
+        "_id": "6948cbd34615c27562f988be"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 42,
+        "_id": "6948cbd34615c27562f988bf"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 37,
+        "_id": "6948cbd34615c27562f988c0"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.604Z"
+  },
+  {
+    "id": "sikar",
+    "district": "Sikar",
+    "name": "Sikar",
+    "stations": [],
+    "summary": {
+      "totalAssets": 447,
+      "activeAssets": 119,
+      "flow": 377,
+      "pressure": 4.33,
+      "alerts": 1
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 173,
+      "alerts": 2,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 88,
+        "_id": "6948cbd34615c27562f988c3"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 69,
+        "_id": "6948cbd34615c27562f988c4"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 26,
+        "_id": "6948cbd34615c27562f988c5"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 81,
+        "_id": "6948cbd34615c27562f988c6"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 51,
+        "_id": "6948cbd34615c27562f988c7"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 31,
+        "_id": "6948cbd34615c27562f988c8"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 40,
+        "_id": "6948cbd34615c27562f988c9"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.609Z"
+  },
+  {
+    "id": "sirohi",
+    "district": "Sirohi",
+    "name": "Sirohi",
+    "stations": [],
+    "summary": {
+      "totalAssets": 494,
+      "activeAssets": 195,
+      "flow": 357,
+      "pressure": 1.48,
+      "alerts": 4
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 177,
+      "alerts": 1,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 30,
+        "_id": "6948cbd34615c27562f988cc"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 99,
+        "_id": "6948cbd34615c27562f988cd"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 87,
+        "_id": "6948cbd34615c27562f988ce"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 80,
+        "_id": "6948cbd34615c27562f988cf"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 56,
+        "_id": "6948cbd34615c27562f988d0"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 43,
+        "_id": "6948cbd34615c27562f988d1"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 31,
+        "_id": "6948cbd34615c27562f988d2"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.613Z"
+  },
+  {
+    "id": "tonk",
+    "district": "Tonk",
+    "name": "Tonk",
+    "stations": [],
+    "summary": {
+      "totalAssets": 390,
+      "activeAssets": 181,
+      "flow": 558,
+      "pressure": 3.51,
+      "alerts": 13
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 160,
+      "alerts": 1,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 90,
+        "_id": "6948cbd34615c27562f988d5"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 21,
+        "_id": "6948cbd34615c27562f988d6"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 70,
+        "_id": "6948cbd34615c27562f988d7"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 28,
+        "_id": "6948cbd34615c27562f988d8"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 58,
+        "_id": "6948cbd34615c27562f988d9"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 86,
+        "_id": "6948cbd34615c27562f988da"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 68,
+        "_id": "6948cbd34615c27562f988db"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.617Z"
+  },
+  {
+    "id": "udaipur",
+    "district": "Udaipur",
+    "name": "Udaipur",
+    "stations": [],
+    "summary": {
+      "totalAssets": 126,
+      "activeAssets": 174,
+      "flow": 339,
+      "pressure": 1.61,
+      "alerts": 17
+    },
+    "systemStatus": {
+      "districts": 1,
+      "stations": 1,
+      "assets": 115,
+      "alerts": 4,
+      "blocks": 1,
+      "panchayats": 1
+    },
+    "progressSeries": [
+      {
+        "date": "2025-12-22",
+        "connections": 42,
+        "_id": "6948cbd34615c27562f988de"
+      },
+      {
+        "date": "2025-12-21",
+        "connections": 82,
+        "_id": "6948cbd34615c27562f988df"
+      },
+      {
+        "date": "2025-12-20",
+        "connections": 25,
+        "_id": "6948cbd34615c27562f988e0"
+      },
+      {
+        "date": "2025-12-19",
+        "connections": 52,
+        "_id": "6948cbd34615c27562f988e1"
+      },
+      {
+        "date": "2025-12-18",
+        "connections": 23,
+        "_id": "6948cbd34615c27562f988e2"
+      },
+      {
+        "date": "2025-12-17",
+        "connections": 43,
+        "_id": "6948cbd34615c27562f988e3"
+      },
+      {
+        "date": "2025-12-16",
+        "connections": 23,
+        "_id": "6948cbd34615c27562f988e4"
+      }
+    ],
+    "month": 12,
+    "year": 2025,
+    "__v": 0,
+    "createdAt": "2025-12-05T06:40:32.760Z",
+    "updatedAt": "2025-12-22T04:40:51.621Z"
+  },
+  {
+    "year": 2026,
+    "district": "Ajmer",
+    "month": 2,
+    "__v": 0,
+    "createdAt": "2026-02-17T12:24:14.373Z",
+    "progressSeries": [
+      {
+        "date": "2026-02-17",
+        "connections": 94,
+        "_id": "699460fa97277da089d89807"
+      },
+      {
+        "date": "2026-02-16",
+        "connections": 81,
+        "_id": "699460fa97277da089d89808"
+      },
+      {
+        "date": "2026-02-15",
+        "connections": 86,
+        "_id": "699460fa97277da089d89809"
+      },
+      {
+        "date": "2026-02-14",
+        "connections": 54,
+        "_id": "699460fa97277da089d8980a"
+      },
+      {
+        "date": "2026-02-13",
+        "connections": 79,
+        "_id": "699460fa97277da089d8980b"
+      },
+      {
+        "date": "2026-02-12",
+        "connections": 32,
+        "_id": "699460fa97277da089d8980c"
+      },
+      {
+        "date": "2026-02-11",
+        "connections": 37,
+        "_id": "699460fa97277da089d8980d"
+      }
+    ],
+    "stations": [],
+    "summary": {
+      "totalAssets": 327,
+      "activeAssets": 190,
+      "flow": 494,
+      "pressure": 2.58,
+      "alerts": 10
+    },
+    "updatedAt": "2026-02-17T12:37:14.445Z"
+  }
+]
